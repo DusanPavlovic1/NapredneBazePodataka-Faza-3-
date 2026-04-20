@@ -1,0 +1,156 @@
+.auth-page {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* MAIN LAYOUT */
+.auth-container {
+    display: flex;
+    gap: 20px;
+
+    background: white;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+    max-width: 900px;
+    width: 100%;
+
+    animation: fadeIn 0.5s ease;
+}
+
+/* LEFT CARD */
+.auth-card {
+    flex: 1;
+    padding: 30px;
+    text-align: center;
+}
+
+.auth-card h2 {
+    margin-bottom: 20px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 12px;
+
+    margin: 10px 0;
+
+    border-radius: 8px;
+    border: 1px solid #ddd;
+
+    outline: none;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #4facfe;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #3b8de0;
+}
+
+.auth-card p {
+    margin-top: 10px;
+    color: #007bff;
+    cursor: pointer;
+}
+
+/* RIGHT INFO CARD */
+.auth-info {
+    flex: 1;
+
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+
+    padding: 30px;
+}
+
+.auth-info h2 {
+    margin-bottom: 15px;
+}
+
+.auth-info p {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* LISTA */
+.auth-info ul {
+    list-style: none;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.auth-info li {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 15px;
+    line-height: 1.4;
+
+    transition: 0.3s;
+}
+
+/* hover efekat da deluje “življe” */
+.auth-info li:hover {
+    transform: translateX(5px);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .auth-container {
+        flex-direction: column;
+    }
+
+    .auth-info {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .auth-info ul {
+        align-items: center;
+    }
+
+    .auth-info li {
+        justify-content: center;
+        text-align: center;
+    }
+}

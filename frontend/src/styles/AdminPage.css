@@ -1,0 +1,187 @@
+.admin-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+    animation: fadePage 0.5s ease;
+}
+
+/* TITLE */
+.admin-title {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+/* GRID */
+.admin-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* CARD */
+.admin-card {
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    border-radius: 15px;
+    padding: 18px;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+
+    animation: cardIn 0.4s ease forwards;
+    opacity: 0;
+    transform: translateY(15px);
+}
+
+/* COMPACT CARD */
+.admin-card.compact {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+/* HEADINGS */
+.admin-card h2 {
+    margin-bottom: 10px;
+}
+
+.admin-card h3 {
+    margin-top: 10px;
+}
+
+/* INPUTS */
+.admin-card input {
+    width: 100%;
+    padding: 10px;
+
+    margin: 6px 0;
+
+    border-radius: 8px;
+    border: 1px solid #ddd;
+
+    outline: none;
+
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.admin-card input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+}
+
+/* BUTTONS */
+.admin-card button {
+    width: 100%;
+    padding: 10px;
+
+    margin-top: 8px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #667eea;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.admin-card button:hover {
+    background: #5a67d8;
+    transform: translateY(-2px);
+}
+
+/* SECTION BLOCK */
+.section {
+    background: #f7f7f7;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 0;
+    border-radius: 10px;
+
+    animation: fadeIn 0.3s ease;
+}
+
+/* LESSON */
+.lesson {
+    background: #eee;
+    padding: 6px;
+    margin-top: 5px;
+
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* BLOCK */
+.block {
+    margin-top: 10px;
+}
+
+/* ANIMATIONS */
+@keyframes fadePage {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes cardIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .admin-page {
+        padding: 20px 12px;
+    }
+
+    .admin-grid {
+        width: 80%;
+        padding: 0 10px;
+    }
+
+    .admin-card {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .admin-card.compact {
+        width: 100%;
+        max-width: 100%;
+        margin: 10px 10px 30px 0px;
+
+        box-sizing: border-box;
+    }
+
+}

@@ -1,0 +1,148 @@
+.courses-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+
+    background: linear-gradient(135deg, #8360c3, #2ebf91);
+
+    /* PAGE ANIMATION */
+    animation: pageFade 0.6s ease;
+}
+
+@keyframes pageFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HEADER */
+.courses-header {
+    text-align: center;
+    color: white;
+    margin-bottom: 40px;
+
+    animation: fadeDown 0.6s ease;
+}
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.courses-header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.guest-info {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+/* SEARCH */
+.search-box input {
+    padding: 12px 15px;
+    width: 300px;
+
+    border-radius: 10px;
+    border: none;
+
+    outline: none;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+    transform: scale(1.03);
+}
+
+/* GRID */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* CARD */
+.course-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    /* entry animation */
+    opacity: 0;
+    transform: translateY(20px);
+    animation: cardIn 0.5s ease forwards;
+}
+
+/* stagger animation (iz JS delay-a) */
+@keyframes cardIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.course-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.course-card h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.course-card p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* LINK */
+.details-link {
+    color: #4facfe;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.course-card:hover .details-link {
+    letter-spacing: 0.5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .courses-header h1 {
+        font-size: 28px;
+    }
+
+    .search-box input {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .course-card {
+        animation-duration: 0.4s;
+    }
+}
